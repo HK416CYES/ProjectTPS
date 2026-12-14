@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c44084c6b65265f4eb636613a58cf978, type: 3}
+  m_Name: HK416FootAudioInfo
+  m_EditorClassIdentifier: 
+  footStepAudioLists:
+  - groundType: 0
+    audioList: {fileID: 11400000, guid: 31e435fdc36adc84090ad74e77d82081, type: 2}
+  - groundType: 1
+    audioList: {fileID: 0}
+  - groundType: 2
+    audioList: {fileID: 11400000, guid: 65afeb0d6086aa34f8898f1827341977, type: 2}
+  - groundType: 3
+    audioList: {fileID: 0}
+  - groundType: 4
+    audioList: {fileID: 0}
+  - groundType: 5
+    audioList: {fileID: 0}
+  - groundType: 6
+    audioList: {fileID: 11400000, guid: fd3d37cf11321a946be2bcd90d7c8fca, type: 2}
+  - groundType: 7
+    audioList: {fileID: 11400000, guid: cc0c7cb776a3aaf4d881b0c9880c1182, type: 2}
+  - groundType: 8
+    audioList: {fileID: 11400000, guid: 61c39872d92923448b9ef979fc13f115, type: 2}
+  - groundType: 9
+    audioList: {fileID: 0}

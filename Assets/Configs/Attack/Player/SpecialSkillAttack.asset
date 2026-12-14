@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4af73b6fc5adc8a47afe248605180958, type: 3}
+  m_Name: SpecialSkillAttack
+  m_EditorClassIdentifier: 
+  AnimationName: SpecialSkill
+  AnimationEndCheckRate: 1
+  ReleaseData:
+    SpawnObj:
+      Prefab: {fileID: 7941633967577956477, guid: 8f758ed5fec1556489e6dbfd3960b1ff,
+        type: 3}
+      SkillEffectCreateAudio:
+        audioClip: {fileID: 0}
+        audioVolume: 1
+      Position: {x: 0, y: 1.37, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: {x: 1.2, y: 1.2, z: 1.2}
+      DelayTime: 0
+    SkillReleaseAudio:
+      audioClip: {fileID: 0}
+      audioVolume: 1
+    CanRotate: 0
+    AttackData:
+      SpawnObj:
+        Prefab: {fileID: 0}
+        SkillEffectCreateAudio:
+          audioClip: {fileID: 0}
+          audioVolume: 0
+        Position: {x: 0, y: 0, z: 0}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: {x: 1, y: 1, z: 1}
+        DelayTime: 0
+      SkillStartAudio:
+        audioClip: {fileID: 0}
+        audioVolume: 0
+      HitData:
+        DamageValue: 0
+        HardTime: 0
+        RepelVelocity: {x: 0, y: 0, z: 0}
+        RepelTime: 0
+        Down: 0
+        BreakDefense: 0
+      ScreenImpulseValue: 0
+      ChromaticAberrationValue: 0
+      FreezeFrameTime: 0
+      FreezeGameTime: 0
+      skillHitEFConfig: {fileID: 0}
+  AttackData: []

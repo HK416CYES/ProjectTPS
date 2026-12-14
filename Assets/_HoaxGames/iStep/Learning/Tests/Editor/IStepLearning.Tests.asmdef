@@ -1,0 +1,6 @@
+{
+  "name": "IStepLearning.Tests",
+  "references": ["IStepLearning.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

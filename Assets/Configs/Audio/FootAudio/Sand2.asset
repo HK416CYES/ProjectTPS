@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb6d6c3df2dfa3f419d6e6c8bd17a5a9, type: 3}
+  m_Name: Sand2
+  m_EditorClassIdentifier: 
+  volume: 1
+  audioClips:
+  - {fileID: 8300000, guid: 6ca61214749976d4cb9b8796d34e9c35, type: 3}
+  - {fileID: 8300000, guid: fe0f2e8fcba2afe48a2fdde2cfd12b5e, type: 3}
+  - {fileID: 8300000, guid: 34aa360f3494c9f40b5c491789067a76, type: 3}
+  - {fileID: 8300000, guid: 7d61ba979ca001140a3ae3b56454c782, type: 3}
+  - {fileID: 8300000, guid: 2e5d2037e2f18514a81fc3da3bb4c48b, type: 3}
+  - {fileID: 8300000, guid: 231fbe957a0e34547b0ae424b2d81d1f, type: 3}
+  - {fileID: 8300000, guid: 182e99d056460174bbaab58e6a8611aa, type: 3}
+  - {fileID: 8300000, guid: c0652d60a5f81a244a68b661f06e9f03, type: 3}
+  - {fileID: 8300000, guid: 09922a1702bf3ff48ae595c6ee418799, type: 3}
+  - {fileID: 8300000, guid: 0563aa8cd1ff5c24fa53d549496dc290, type: 3}
+  - {fileID: 8300000, guid: abfbc64d7e9cefd459b561c8cf23b329, type: 3}
+  - {fileID: 8300000, guid: 71eb9610a3c2caf45a5efa79ea3620e0, type: 3}
+  - {fileID: 8300000, guid: 5b146fc12a72be64ebc71fa9f506d0aa, type: 3}
+  - {fileID: 8300000, guid: 2d25966be82ebf04691227ff8ee69020, type: 3}
+  - {fileID: 8300000, guid: 77e0ed6eed4e2324a87f64810bf76192, type: 3}
+  - {fileID: 8300000, guid: df124a0c10b0d614983612ff8d57d5a9, type: 3}
+  - {fileID: 8300000, guid: 0129ddc9960d31d41bd89a7576fc54c3, type: 3}
+  - {fileID: 8300000, guid: 5f6a09f2b37766c4a89a9cee26d8d104, type: 3}
+  - {fileID: 8300000, guid: 4bf739a0160f9484a96fcf9511ee42c8, type: 3}
+  - {fileID: 8300000, guid: 08c9d1bd7fb9038489e18afa7043e78a, type: 3}
